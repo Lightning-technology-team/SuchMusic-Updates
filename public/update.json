@@ -1,8 +1,8 @@
 {
-  "versionName": "1.5.8",
-  "versionCode": 180,
+  "versionName": "1.5.9",
+  "versionCode": 181,
   "force": false,
   "cf": "https://dl.lightning-team.de5.net/latest.apk",
   "github": "https://github.com/Lightning-technology-team/SuchMusic-Updates/releases/download/apk-latest/SuchMusic-latest.apk",
-  "changelog": "横屏底部四个图标改回「在左栏内均分」：和上面的进度条、播放控制处在同一条宽度带上，不再挤在左下角一小撮。仍然只有图标、没有文字。\n\n竖屏不受影响。"
+  "changelog": "横屏底部四个图标与上面的控制按钮严格对齐了：下载对着循环、分享对着上一首、定时对着下一首、更多对着列表，中心误差不超过 1 像素，播放键正下方留空。\n\n· 两行改为共用同一套网格，任何屏宽都不会再错位\n· 四个图标收进左栏底部，仍只有图标没有文字\n· 封面大小改为按剩余空间分配，小屏横屏不再把图标热区挤小\n· 竖屏布局保持不变"
 }
