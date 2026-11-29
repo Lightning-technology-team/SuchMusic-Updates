@@ -1,8 +1,8 @@
 {
-  "versionName": "1.5.9",
-  "versionCode": 181,
+  "versionName": "1.6.0",
+  "versionCode": 182,
   "force": false,
   "cf": "https://dl.lightning-team.de5.net/latest.apk",
   "github": "https://github.com/Lightning-technology-team/SuchMusic-Updates/releases/download/apk-latest/SuchMusic-latest.apk",
-  "changelog": "横屏底部四个图标与上面的控制按钮严格对齐了：下载对着循环、分享对着上一首、定时对着下一首、更多对着列表，中心误差不超过 1 像素，播放键正下方留空。\n\n· 两行改为共用同一套网格，任何屏宽都不会再错位\n· 四个图标收进左栏底部，仍只有图标没有文字\n· 封面大小改为按剩余空间分配，小屏横屏不再把图标热区挤小\n· 竖屏布局保持不变"
+  "changelog": "### 变更\n- **全 App 统一走同一套设计令牌**：30 个页面与组件的颜色、圆角、间距、投影\n  全部归位到 `AppColors / AppSpace / AppRadius / AppShadow`，不再各页各写一套。\n  改动范围内的裸色值从 254 处收到 62 处，剩余全部是 `Colors.transparent`\n  （语义即透明）与 onBrand 的白色。\n- 深色播放页补齐 night 语义色板（画布 / 浮起层 / 发丝线 / 三级文字 / 强调色），\n  页内不再直接写黑色系。\n\n### 修复\n- **亮色封面下歌词看不清楚**：非当前行歌词曾被改成不透明深灰，又叠加\n  0.6 / 0.35 / 0.15 的透明度阶梯，等于双重压暗；封面偏亮时（背景取自封面\n  模糊色）远处歌词直接糊进背景。现在统一以近白打底，层级只由透明度表达，\n  深色、浅色封面都能读。\n- 歌手名、进度时间、无歌词提示、单曲歌词、歌单头图副标题、首页卡片副标题\n  同步改用 onImage 语义色，保证叠在封面上的文字对比度。\n- 进度槽由深灰改为近白 22%，与已播进度条形成清楚两段。\n\n---"
 }
